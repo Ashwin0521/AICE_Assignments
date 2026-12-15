@@ -1,0 +1,64 @@
+{
+  "title": "Unity in Tamil Heritage",
+  "image_settings": {
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "style": "vibrant semi-realistic digital painting, warm festive mood",
+    "camera": "wide-angle, eye level, slight elevation to show the whole scene",
+    "lighting": "golden-hour sunlight, soft warm glow, gentle lens flare"
+  },
+  "scene": {
+    "setting": "a Tamil Nadu village street during the Pongal harvest festival",
+    "time_of_day": "early morning sunrise",
+    "mood": "joyful, peaceful, welcoming, a sense of community"
+  },
+  "elements": [
+    {
+      "name": "Religious harmony (central focus)",
+      "weight": 10,
+      "description": "A Dravidian temple gopuram, a white mosque with domes and minarets, and a church with a cross stand side by side on the skyline. In the foreground, a Hindu family, a Muslim family and a Christian family share sweet Pongal from one clay pot, smiling together."
+    },
+    {
+      "name": "Pongal pot",
+      "weight": 9,
+      "description": "A decorated clay pot overflowing with boiling milk, tied with turmeric plant and sugarcane, on a firewood stove at the centre of the gathering"
+    },
+    {
+      "name": "Kolam",
+      "weight": 8,
+      "description": "A large, colourful rangoli-style kolam on the ground in front of the group, with a lamp at its centre"
+    },
+    {
+      "name": "Traditional attire",
+      "weight": 8,
+      "description": "Women in Kanchipuram silk sarees with jasmine flowers in their hair; men in white veshti and shirts; some people in a skullcap or hijab, and some wearing a cross pendant"
+    },
+    {
+      "name": "Cultural arts",
+      "weight": 7,
+      "description": "A Bharatanatyam dancer mid-pose, and musicians playing the nadaswaram and thavil"
+    },
+    {
+      "name": "Food",
+      "weight": 6,
+      "description": "Banana leaves laid with traditional South Indian dishes for a shared community meal"
+    },
+    {
+      "name": "Nature and village life",
+      "weight": 6,
+      "description": "Coconut trees, paddy fields in the background, decorated cows with painted horns (Mattu Pongal), and sugarcane bundles"
+    },
+    {
+      "name": "Tamil text",
+      "weight": 5,
+      "description": "A small banner in elegant Tamil script reading 'யாதும் ஊரே யாவரும் கேளிர்' (Every town is our town, everyone is our kin)"
+    }
+  ],
+  "color_palette": ["saffron", "turmeric yellow", "temple red", "deep green", "white", "gold"],
+  "composition": {
+    "foreground": "the families sharing Pongal around the kolam and the pot",
+    "midground": "the dancer, the musicians and the decorated cows",
+    "background": "the temple, mosque and church together on the skyline, with paddy fields and coconut trees"
+  },
+  "negative_prompt": "real or famous people, distorted faces, extra fingers, misspelled or garbled text, dark or gloomy mood, conflict, political symbols, watermark, logo, low quality, blurry"
+}

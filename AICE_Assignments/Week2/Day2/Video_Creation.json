@@ -1,0 +1,48 @@
+{
+  "title": "Unity in Tamil Heritage",
+  "video_settings": {
+    "duration": "15 seconds",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "frame_rate": "24 fps, cinematic",
+    "style": "vibrant semi-realistic cinematic look, warm festive colour grade",
+    "lighting": "golden-hour sunrise, soft warm glow"
+  },
+  "music": {
+    "reference_track": "Semmozhiyaana Thamizh Mozhiyaam (World Classical Tamil Conference anthem, 2010), to be added in post-production",
+    "generated_music_style": "original grand Tamil orchestral piece with choir, nadaswaram and thavil; quick build to a proud crescendo",
+    "sync_note": "music peaks on Shot 3"
+  },
+  "shots": [
+    {
+      "shot": 1,
+      "time": "0–3s",
+      "visual": "A colourful kolam with a lit brass lamp at its centre, in front of a village home at sunrise",
+      "camera": "top-down close-up, slow rotation",
+      "audio": "soft veena notes and a temple bell"
+    },
+    {
+      "shot": 2,
+      "time": "3–7s",
+      "visual": "A decorated clay Pongal pot boils over; women in silk sarees with jasmine in their hair and men in white veshti cheer",
+      "camera": "low-angle close-up pulling back to reveal the crowd",
+      "audio": "thavil and nadaswaram kick in"
+    },
+    {
+      "shot": 3,
+      "time": "7–12s",
+      "visual": "UNITY MOMENT: Hindu, Muslim (skullcap, hijab) and Christian (cross pendant) families sit together on banana leaves, sharing Pongal from one pot and smiling. The camera rises to reveal a temple gopuram, a mosque and a church side by side on the skyline.",
+      "camera": "slow crane up from the families to a wide skyline view",
+      "audio": "full orchestral and choir crescendo"
+    },
+    {
+      "shot": 4,
+      "time": "12–15s",
+      "visual": "Fade to a warm gold background with the Tamil text 'யாதும் ஊரே யாவரும் கேளிர்'",
+      "camera": "static, soft text fade-in",
+      "audio": "music resolves softly with a single bell"
+    }
+  ],
+  "color_palette": ["saffron", "turmeric yellow", "temple red", "deep green", "white", "gold"],
+  "negative_prompt": "real or famous people, distorted faces or hands, flickering, morphing objects, garbled text, gloomy mood, conflict, political symbols, watermark, logo, blurry"
+}
